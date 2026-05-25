@@ -17,7 +17,7 @@ CRISPR-Cas is a defense mechanism found in bacteria and archaea that protects th
 - Gene therapy
 - Disease research
 - Crop improvement
-- Genome egineering
+- Genome engineering
 
 ## My understanding
 This paper helped me understand how CRISPR has evolved from a bacterial defense system into a very powerful tool in gene editing and modern molecular biology.
